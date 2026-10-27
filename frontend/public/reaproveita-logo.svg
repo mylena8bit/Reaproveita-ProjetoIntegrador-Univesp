@@ -1,0 +1,32 @@
+<svg width="320" height="120" viewBox="0 0 320 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="320" height="120" rx="28" fill="#0F2F27"/>
+
+  <g transform="translate(18 16)">
+    <rect x="0" y="0" width="88" height="88" rx="22" fill="#1B5B4B"/>
+
+    <g transform="translate(44 44)">
+      <circle r="9" fill="#F3F9F2"/>
+
+      <g fill="#F7FFF8" opacity="0.96">
+        <ellipse cx="0" cy="-20" rx="11" ry="18"/>
+        <ellipse cx="17" cy="-9" rx="11" ry="18" transform="rotate(45 17 -9)"/>
+        <ellipse cx="17" cy="9" rx="11" ry="18" transform="rotate(90 17 9)"/>
+        <ellipse cx="0" cy="20" rx="11" ry="18" transform="rotate(135 0 20)"/>
+        <ellipse cx="-17" cy="9" rx="11" ry="18" transform="rotate(180 -17 9)"/>
+        <ellipse cx="-17" cy="-9" rx="11" ry="18" transform="rotate(225 -17 -9)"/>
+      </g>
+
+      <path d="M0 8C7 18 10 28 8 38C2 40 -4 39 -8 35C-10 27 -6 17 0 8Z" fill="#A8D8A2"/>
+      <path d="M0 8C-7 18 -10 28 -8 38C-2 40 4 39 8 35C10 27 6 17 0 8Z" fill="#7DBE7E"/>
+      <path d="M0 40C-4 46 -3 54 0 62C4 54 3 46 0 40Z" fill="#5E9B61"/>
+      <path d="M0 42C-12 45 -18 53 -20 62C-12 63 -3 60 0 53C1 48 1 45 0 42Z" fill="#7BBE82"/>
+      <path d="M0 42C12 45 18 53 20 62C12 63 3 60 0 53C-1 48 -1 45 0 42Z" fill="#7BBE82"/>
+    </g>
+  </g>
+
+  <g transform="translate(122 24)">
+    <text x="0" y="32" fill="#F4F8F2" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="0.06em">REAPROVEITA</text>
+    <text x="2" y="58" fill="#A9D6B7" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="0.16em">ALIMENTOS</text>
+    <path d="M0 72H175" stroke="#2D7C60" stroke-width="2"/>
+  </g>
+</svg>
